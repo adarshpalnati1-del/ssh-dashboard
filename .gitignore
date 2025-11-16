@@ -1,0 +1,27 @@
+# Binaries
+/ssh-dashboard
+/ssh-dashboard-*
+test_*
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+vendor/
+
+# GoReleaser
+dist/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
